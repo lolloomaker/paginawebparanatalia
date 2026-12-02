@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El reto</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <main class="portada">
+
+    <h1>El reto</h1>
+    <p class="subtitulo">Si siempre me ganas, haz esto en menos intentos que yo</p>
+
+    <p class="marcador">
+      Mi marca: <strong id="record">14</strong> intentos
+      &nbsp;|&nbsp;
+      Tus intentos: <strong id="intentos">0</strong>
+    </p>
+
+    <div class="tablero" id="tablero"></div>
+
+    <p class="mensaje" id="mensaje"></p>
+
+    <button class="boton-juego" id="reiniciar">Empezar de nuevo</button>
+
+    <a href="recuerdo1.html" class="volver">← Volver</a>
+
+  </main>
+
+  <button class="boton-musica" id="boton-musica" aria-label="Activar música">🎵</button>
+  <audio id="musica" src="musica/U2 - 'With Or Without You' (Official Music Video) - U2VEVO.mp3" loop></audio>
+
+  <script src="juego.js"></script>
+  <script src="musica.js"></script>
+</body>
+</html>
